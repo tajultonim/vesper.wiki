@@ -1,5 +1,3 @@
-# Arrays
-
 Arrays in Vesper are **homogeneous** — every element must share the same type — and can hold values of any supported type, including other arrays.
 
 ```vesper
