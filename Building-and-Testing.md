@@ -1,5 +1,3 @@
-# Building & Testing
-
 ## Building
 
 With the repository cloned (see [[Installation]]), configure and build with CMake:
