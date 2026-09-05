@@ -1,4 +1,7 @@
-# Vesper
+<h1 align="center">
+<img src="https://github.com/tajultonim/vesper/blob/main/icons/vesper-animated.svg" width="70"/><br/>
+VESPER WIKI
+</h1>
 
 > A small, expressive programming language designed for learning, experimentation, and scientific computing.
 
