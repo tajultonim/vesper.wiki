@@ -1,5 +1,3 @@
-# Installation
-
 Vesper is not yet distributed as a pre-built binary or package — you build it from source. This page covers what you need before building; see [[Building and Testing|Building-and-Testing]] for the actual build steps.
 
 ## Prerequisites
