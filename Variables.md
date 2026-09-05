@@ -1,5 +1,3 @@
-# Variables
-
 Variables in Vesper are **immutable by default**. If you need to reassign a variable after it's declared, mark it explicitly with `mut`.
 
 ```vesper
