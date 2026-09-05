@@ -49,8 +49,8 @@ C++17, CMake, and a hand-written lexer, recursive-descent parser, AST, static ty
 
 ## License
 
-Vesper is released under the [[GPL-3.0 License](https://github.com/tajultonim/vesper/blob/main/LICENSE)](https://github.com/tajultonim/vesper/blob/main/LICENSE).
+Vesper is released under the [GPL-3.0 License](https://github.com/tajultonim/vesper/blob/main/LICENSE).
 
 ## Author
 
-Built by [[Tajul Tonim](https://github.com/tajultonim)](https://github.com/tajultonim), as an ongoing exploration of programming languages, compilers, numerical computing, and high-performance computing.
+Built by [Tajul Tonim](https://github.com/tajultonim), as an ongoing exploration of programming languages, compilers, numerical computing, and high-performance computing.
