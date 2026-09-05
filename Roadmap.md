@@ -1,5 +1,3 @@
-# Roadmap
-
 Vesper is still in its early stages and is being developed incrementally.
 
 ## Language
