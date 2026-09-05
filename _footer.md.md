@@ -1,0 +1,1 @@
+Vesper is released under the [[GPL-3.0 License](https://github.com/tajultonim/vesper/blob/main/LICENSE)](https://github.com/tajultonim/vesper/blob/main/LICENSE) · Built by [[Tajul Tonim](https://github.com/tajultonim)](https://github.com/tajultonim) · [[Repository](https://github.com/tajultonim/vesper)](https://github.com/tajultonim/vesper)
